@@ -50,19 +50,6 @@ Boilerplate rules, agents, and memory templates for AI-assisted IDEs (Cursor and
 - **Cursor** – Copy `.cursor` into your repo; Cursor uses `.cursor/rules` and related conventions.
 - **Other IDEs** – Copy `.agent` (or both). Adapt paths if your tool uses different folder names (e.g. `.agent` vs `.cursor`).
 
-## Publishing this template
-
-1. Create a new GitHub repository (e.g. `ai-ide-governance-templates`).
-2. In the template folder, run:
-   ```bash
-   cd ai-ide-governance-templates
-   git init
-   git add .
-   git commit -m "Initial template: rules, agents, memory, discovery"
-   git remote add origin https://github.com/YOUR_USER/ai-ide-governance-templates.git
-   git branch -M main
-   git push -u origin main
-   ```
 3. In GitHub repo **Settings**, enable **Template repository** so others can use "Use this template".
 4. Add topics: `cursor`, `ai`, `ide`, `templates`, `governance`, `developer-tools`.
 
